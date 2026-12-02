@@ -39,28 +39,27 @@
       "Docking",
       "smina / AutoDock4",
       "Windows · Linux",
-      "Código en GitHub"
+      "Pipeline completo gratis"
     ],
     "descargas": [
       {
         "so": "windows",
         "boton": "Descargar para Windows",
-        "enlace": "https://github.com/Axolotl-Discovery/axolotl-docking/releases/latest/download/AxolotlDocking-Windows.exe"
+        "enlace": "https://github.com/AxoResearch/axolotl-docking-releases/releases/latest/download/AxolotlDocking-Windows.zip"
       },
       {
         "so": "linux",
         "boton": "Descargar para Linux",
-        "enlace": "https://github.com/Axolotl-Discovery/axolotl-docking/releases/latest/download/AxolotlDocking-Linux.sh"
+        "enlace": "https://github.com/AxoResearch/axolotl-docking-releases/releases/latest/download/AxolotlDocking-Linux.sh"
       },
       {
         "so": "mac",
         "boton": "Mac (en pruebas)",
-        "enlace": "https://github.com/Axolotl-Discovery/axolotl-docking/releases/latest/download/AxolotlDocking-Mac.zip",
+        "enlace": "https://github.com/AxoResearch/axolotl-docking-releases/releases/latest/download/AxolotlDocking-Mac.zip",
         "secundario": true
       }
     ],
     "nota": "Windows 10/11 (usa WSL2) · Linux · internet y ~6 GB libres · la instalación tarda 15-30 min. Mac: versión en pruebas.",
-    "codigo": "https://github.com/Axolotl-Discovery/axolotl-docking",
     "imagen": "assets/educacion/docking.png"
   }
 ]
